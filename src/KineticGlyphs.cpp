@@ -246,8 +246,8 @@ PF_Err ParamsSetup(
             AEFX_CLR_STRUCT(def);
             PF_ADD_ARBITRARY2(
                 "Text Data",
-                1,
-                1,
+                0,
+                0,
                 0,
                 PF_PUI_NO_ECW_UI | PF_PUI_INVISIBLE,
                 defaultTextH,
@@ -279,8 +279,8 @@ PF_Err ParamsSetup(
             AEFX_CLR_STRUCT(def);
             PF_ADD_ARBITRARY2(
                 "Font Path Data",
-                1,
-                1,
+                0,
+                0,
                 0,
                 PF_PUI_NO_ECW_UI | PF_PUI_INVISIBLE,
                 defaultFontH,
