@@ -1,0 +1,46 @@
+# CMake build directories
+build/
+build-*/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+
+# Visual Studio / MSVC
+.vs/
+*.user
+*.suo
+*.sln
+*.vcxproj*
+*.filters
+x64/
+Win32/
+Debug/
+Release/
+
+# Xcode / macOS
+*.xcodeproj/
+*.xcworkspace/
+xcuserdata/
+DerivedData/
+
+# Generated PiPL intermediates
+*.rr
+*.rrc
+*.rc
+*.rsrc
+*.res
+
+# Compiled plugin binaries
+*.aex
+*.plugin
+*.dll
+*.dylib
+*.pdb
+*.ilk
+*.exp
+*.lib
+
+# OS metadata
+.DS_Store
+Thumbs.db
+desktop.ini
