@@ -824,7 +824,8 @@ extern "C" DllExport PF_Err PluginDataEntryFunction2(
     SPBasicSuite*     /*inSPBasicSuitePtr*/,
     const char*       /*inHostName*/,
     const char*       /*inHostVersion*/) {
-    return PF_REGISTER_EFFECT_EXT2(
+    PF_Err result = PF_Err_INVALID_CALLBACK;
+    PF_REGISTER_EFFECT_EXT2(
         inPtr,
         inPluginDataCallBackPtr,
         "KineticGlyphs",
@@ -833,6 +834,7 @@ extern "C" DllExport PF_Err PluginDataEntryFunction2(
         AE_RESERVED_INFO,
         "EffectMain",
         "https://github.com/kineticglyphs/KineticGlyphs");
+    return result;
 }
 
 extern "C" DllExport PF_Err EffectMain(

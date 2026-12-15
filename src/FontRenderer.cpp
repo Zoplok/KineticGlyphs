@@ -1,9 +1,9 @@
+#include "FontRenderer.h"
+#include "PlatformDialog.h"
+
 #define STBTT_STATIC
 #define STB_TRUETYPE_IMPLEMENTATION
 #include "stb_truetype.h"
-
-#include "FontRenderer.h"
-#include "PlatformDialog.h"
 
 #include <algorithm>
 #include <cmath>

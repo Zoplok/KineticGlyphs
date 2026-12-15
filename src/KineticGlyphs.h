@@ -8,6 +8,7 @@
 #include "AE_Macros.h"
 #include "Param_Utils.h"
 #include "Smart_Utils.h"
+#include "SPBasic.h"
 
 #include "FontRenderer.h"
 
